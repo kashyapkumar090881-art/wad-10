@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#d6464a"/>
+  <circle cx="32" cy="32" r="24" fill="#ece7df"/>
+  <path d="M32 10 36 22 49 20 41 31 50 42 37 40 32 53 27 40 14 42 23 31 15 20 28 22Z" fill="#bd3943"/>
+  <text x="32" y="37" fill="#fff" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">PBKS</text>
+</svg>

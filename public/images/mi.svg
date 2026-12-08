@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#13559a"/>
+  <circle cx="32" cy="32" r="25" fill="#e7b84a"/>
+  <circle cx="32" cy="32" r="21" fill="#11477e"/>
+  <path d="M32 12 35 25 49 23 40 33 49 43 35 41 32 53 29 41 15 43 24 33 15 23 29 25Z" fill="#e7b84a"/>
+  <text x="32" y="37" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">MI</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#d13b36"/>
+  <circle cx="32" cy="32" r="24" fill="#17212c"/>
+  <path d="m32 10 5 10 11 2-8 8 2 12-10-6-10 6 2-12-8-8 11-2Z" fill="#d8ad4c"/>
+  <text x="32" y="39" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">RCB</text>
+</svg>

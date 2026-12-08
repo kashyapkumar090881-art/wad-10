@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#ec85ae"/>
+  <circle cx="32" cy="32" r="24" fill="#21458b"/>
+  <path d="M32 10 36 22 49 20 41 31 50 42 37 41 32 53 27 41 14 42 23 31 15 20 28 22Z" fill="#ec85ae"/>
+  <text x="32" y="37" fill="#fff" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">RR</text>
+</svg>
